@@ -295,7 +295,7 @@ export default function AssetScreen() {
 
               {signedIn && (
                 <Text style={[styles.lineDim, { marginTop: 10 }]}>
-                  Cash: {cash == null ? "—" : money(cash)} · You own{" "}
+                  Belief Points: {cash == null ? "—" : money(cash)} · You own{" "}
                   {sharesOwned} {sharesOwned === 1 ? "share" : "shares"}
                 </Text>
               )}
